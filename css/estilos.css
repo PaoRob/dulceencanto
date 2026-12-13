@@ -1,0 +1,399 @@
+@charset "UTF-8";
+/* CSS Document */
+/* =================================
+   ESTILOS GENERALES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FAF8F4;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =================================
+   ENCABEZADO Y NAVEGACIÓN
+================================= */
+
+header {
+    width: 100%;
+    padding: 20px 6%;
+    background-color: #FAF8F4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h2 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.logo p {
+    color: #333333;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: #333333;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A43D60;
+}
+
+
+/* =================================
+   PORTADA PRINCIPAL
+================================= */
+
+.hero {
+    min-height: 480px;
+    padding: 60px 8%;
+    background-color: #EBCDD5;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.hero-contenido {
+    max-width: 500px;
+}
+
+.hero-contenido > p:first-child {
+    font-size: 13px;
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 85px;
+    font-weight: normal;
+    line-height: 1;
+    margin: 15px 0;
+}
+
+.hero-contenido > p:nth-of-type(2) {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.hero-contenido a {
+    display: inline-block;
+    background-color: #A43D60;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-contenido a:hover {
+    background-color: #842D4B;
+}
+
+.hero-imagen img {
+    width: 420px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+
+/* =================================
+   CATÁLOGO Y GALERÍA
+================================= */
+
+.catalogo {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.catalogo h2 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 40px;
+}
+
+.categorias {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.categoria {
+    width: 260px;
+}
+
+.categoria img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.categoria h3 {
+    display: inline-block;
+    background-color: #A43D60;
+    color: white;
+    padding: 8px 35px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+
+/* =================================
+   PRODUCTOS FAVORITOS
+================================= */
+
+.favoritos {
+    background-color: #F6E7E9;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.favoritos h2 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 45px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.favoritos > a {
+    display: inline-block;
+    color: #A43D60;
+    margin-bottom: 35px;
+    text-decoration: underline;
+}
+
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.producto {
+    width: 300px;
+    background-color: #FAF8F4;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+}
+
+.producto img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.producto h3 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 23px;
+    margin: 15px 20px 5px;
+}
+
+.producto p {
+    color: #A43D60;
+    font-weight: bold;
+    margin: 10px 20px 20px;
+}
+
+
+/* =================================
+   PEDIDOS PERSONALIZADOS
+================================= */
+
+.pedido {
+    background-color: #985568;
+    color: white;
+    padding: 50px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.pedido h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.pedido p {
+    max-width: 550px;
+    font-size: 15px;
+}
+
+.pedido a {
+    background-color: #FAF8F4;
+    color: #A43D60;
+    padding: 12px 45px;
+    border-radius: 30px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.pedido a:hover {
+    background-color: #F3D99A;
+}
+
+
+/* =================================
+   PIE DE PÁGINA
+================================= */
+
+footer {
+    background-color: #EBCDD5;
+    padding: 50px 8%;
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+footer h2 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+    font-size: 28px;
+}
+
+footer h3 {
+    color: #A43D60;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #333333;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-logo {
+    max-width: 240px;
+}
+
+
+/* =================================
+   DISEÑO RESPONSIVO
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-imagen img {
+        width: 100%;
+        max-width: 400px;
+        height: 280px;
+    }
+
+    .catalogo h2 {
+        font-size: 34px;
+    }
+
+    .pedido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .pedido h2 {
+        font-size: 32px;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .catalogo,
+    .favoritos {
+        padding: 50px 20px;
+    }
+
+    .categoria,
+    .producto {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .favoritos h2 {
+        font-size: 36px;
+    }
+
+}
