@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto - Dulce Encanto</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FAF8F4;
+    color: #333;
+}
+
+header {
+    background-color: #EBCDD5;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-family: "Times New Roman", serif;
+    color: #A43D60;
+    font-size: 42px;
+    margin: 0;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #A43D60;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.contacto {
+    padding: 50px 8%;
+}
+
+h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 45px;
+    color: #A43D60;
+    text-align: center;
+    font-weight: normal;
+}
+
+.descripcion {
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.contenedor {
+    display: flex;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+    align-items: flex-start;
+}
+
+.informacion {
+    flex: 1;
+    padding: 25px;
+}
+
+h3 {
+    font-family: "Times New Roman", serif;
+    font-size: 30px;
+    color: #A43D60;
+    font-weight: normal;
+}
+
+h4 {
+    color: #A43D60;
+    margin-bottom: 5px;
+}
+
+.informacion p {
+    margin-top: 5px;
+    line-height: 1.6;
+}
+
+form {
+    flex: 1;
+    min-width: 0;
+    background-color: #EBCDD5;
+    padding: 35px;
+    border-radius: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #D7B5BF;
+    border-radius: 10px;
+    background-color: #FAF8F4;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button, .whatsapp {
+    display: inline-block;
+    background-color: #A43D60;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover, .whatsapp:hover {
+    background-color: #842D4B;
+}
+
+footer {
+    background-color: #EBCDD5;
+    color: #A43D60;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        flex-direction: column;
+    }
+
+    .informacion, form {
+        width: 100%;
+    }
+
+    h2 {
+        font-size: 35px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Dulce Encanto</h1>
+<p>Repostería artesanal</p>
+
+<nav>
+<a href="../index.html">Inicio</a>
+<a href="../index.html#catalogo">Catálogo</a>
+<a href="../index.html#galeria">Galería</a>
+<a href="../index.html#pedidos">Pedidos</a>
+<a href="../index.html#nosotros">Nosotros</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+
+</header>
+
+<main>
+
+<section class="contacto">
+
+<h2>Contáctanos</h2>
+
+<p class="descripcion">
+Estamos para endulzar tus momentos especiales.
+<br>
+Escríbenos para realizar tu pedido o resolver tus dudas.
+</p>
+
+<div class="contenedor">
+
+<div class="informacion">
+
+<h3>Información de contacto</h3>
+
+<h4>Teléfono</h4>
+<p>55 72 14 15 27</p>
+
+<h4>Correo electrónico</h4>
+<p>dulceencanto@gmail.com</p>
+
+<h4>Ubicación</h4>
+<p>Puebla, Puebla, México.</p>
+
+<h4>Horario de atención</h4>
+<p>10:00 a.m. a 6:00 p.m.</p>
+
+<h4>Redes sociales</h4>
+<p>Instagram: @dulce_encanto</p>
+<p>Facebook: Dulce Encanto</p>
+
+<a class="whatsapp" href="https://wa.me/525572141527" target="_blank" rel="noopener">
+Contáctanos por WhatsApp
+</a>
+
+</div>
+
+<form id="formulario">
+
+<h3>Envíanos un mensaje</h3>
+
+<label for="nombre">Nombre completo</label>
+<input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+<label for="correo">Correo electrónico</label>
+<input type="email" id="correo" placeholder="Escribe tu correo" required>
+
+<label for="telefono">Teléfono</label>
+<input type="tel" id="telefono" placeholder="Escribe tu teléfono">
+
+<label for="asunto">Asunto</label>
+
+<select id="asunto" required>
+<option value="">Selecciona una opción</option>
+<option>Cotización</option>
+<option>Pedido personalizado</option>
+<option>Información de productos</option>
+<option>Otro</option>
+</select>
+
+<label for="mensaje">Mensaje</label>
+
+<textarea id="mensaje" rows="5" placeholder="¿Cómo podemos ayudarte?" required></textarea>
+
+<button type="submit">Enviar mensaje</button>
+
+</form>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>Dulce Encanto | Repostería artesanal</p>
+<p>Todos los derechos reservados &copy; 2026</p>
+
+</footer>
+
+<script>
+
+document.getElementById("formulario").addEventListener("submit", function(evento) {
+
+evento.preventDefault();
+
+let nombre = document.getElementById("nombre").value;
+let correo = document.getElementById("correo").value;
+let telefono = document.getElementById("telefono").value;
+let asunto = document.getElementById("asunto").value;
+let mensaje = document.getElementById("mensaje").value;
+
+let texto = "Hola, Dulce Encanto!\n\n" +
+"Nombre: " + nombre + "\n" +
+"Correo: " + correo + "\n" +
+"Teléfono: " + telefono + "\n" +
+"Asunto: " + asunto + "\n" +
+"Mensaje: " + mensaje;
+
+let enlace = "https://wa.me/525572141527?text=" + encodeURIComponent(texto);
+
+window.open(enlace, "_blank", "noopener");
+
+});
+
+</script>
+
+</body>
+</html>
