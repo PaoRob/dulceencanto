@@ -1,0 +1,80 @@
+<!-- PEDIDOS PERSONALIZADOS -->
+<section id="pedidos" class="pedido">
+
+    <div class="pedido-titulo">
+        <h2>¡Haz tu pedido!</h2>
+        <p>
+            Cuéntanos cómo imaginas tu postre ideal.
+            Personalizamos cada detalle para hacer
+            especial tu celebración.
+        </p>
+    </div>
+
+    <form id="formulario-pedido">
+
+        <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" required
+            placeholder="Escribe tu nombre">
+        </div>
+
+        <div class="campo">
+            <label for="telefono">Número de teléfono</label>
+            <input type="tel" id="telefono" required
+            placeholder="Tu número de contacto">
+        </div>
+
+        <div class="campo">
+            <label for="producto">¿Qué te gustaría pedir?</label>
+            <select id="producto" required>
+                <option value="">Selecciona una opción</option>
+                <option>Pastel</option>
+                <option>Cupcakes</option>
+                <option>Galletas</option>
+                <option>Postres personalizados</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label for="sabor">Sabor</label>
+            <select id="sabor" required>
+                <option value="">Selecciona un sabor</option>
+                <option>Vainilla</option>
+                <option>Chocolate</option>
+                <option>Red Velvet</option>
+                <option>Fresa</option>
+                <option>Limón</option>
+                <option>Otro / Por definir</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label for="tamano">Tamaño o cantidad</label>
+            <input type="text" id="tamano"
+            placeholder="Ej. 20 personas, 12 cupcakes...">
+        </div>
+
+        <div class="campo">
+            <label for="fecha">Fecha de entrega</label>
+            <input type="date" id="fecha" required>
+        </div>
+
+        <div class="campo">
+            <label for="decoracion">Detalles o decoración</label>
+            <textarea id="decoracion" rows="4"
+            placeholder="Describe cómo te gustaría tu pedido..."></textarea>
+        </div>
+
+        <div class="campo">
+            <label for="presupuesto">Presupuesto aproximado</label>
+            <input type="text" id="presupuesto"
+            placeholder="Ej. $500">
+        </div>
+
+        <button type="submit" class="btn-pedido">
+            Enviar pedido por WhatsApp
+        </button>
+
+    </form>
+
+</section>
