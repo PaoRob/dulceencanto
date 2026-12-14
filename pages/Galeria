@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería | Dulce Encanto</title>
+  <meta name="description" content="Galería de Dulce Encanto: pasteles, cupcakes, galletas y postres artesanales.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/galeria.css">
+</head>
+<body>
+
+  <!-- ================= HEADER (igual que el inicio) ================= -->
+  <header class="header">
+    <div class="header__contenedor">
+      <a href="index.html" class="logo" aria-label="Dulce Encanto, ir al inicio">
+        <img src="img/logo.png" alt="" class="logo__icono">
+        <span class="logo__texto">
+          <span class="logo__nombre">Dulce <em>Encanto</em></span>
+          <span class="logo__lema">Repostería artesanal</span>
+        </span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menu" aria-label="Menú principal">
+        <form class="buscador" role="search" action="#" onsubmit="return false;">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          <input type="search" placeholder="Buscar postres..." aria-label="Buscar">
+        </form>
+
+        <ul class="nav__lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="index.html#catalogo">Catálogo</a></li>
+          <li><a href="galeria.html" class="activo">Galería</a></li>
+          <li><a href="index.html#pedidos">Pedidos</a></li>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+
+        <a href="index.html#pedidos" class="boton nav__pedido">Hacer mi pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ENCABEZADO DE GALERÍA ================= -->
+    <section class="galeria-hero">
+      <img src="img/croissant.png" alt="" class="galeria-hero__deco galeria-hero__deco--izq">
+      <img src="img/cupcake-ilustracion.png" alt="" class="galeria-hero__deco galeria-hero__deco--der">
+
+      <p class="galeria-hero__welcome">Nuestra</p>
+      <h1 class="galeria-hero__titulo">Galería <em>dulce</em></h1>
+      <p class="galeria-hero__texto">Un vistazo a lo que horneamos con cariño para tus celebraciones.</p>
+    </section>
+
+    <!-- ================= FILTROS ================= -->
+    <section class="galeria">
+      <div class="filtros" role="group" aria-label="Filtrar galería">
+        <button class="filtro activo" data-filtro="todo">Todo</button>
+        <button class="filtro" data-filtro="pasteles">Pasteles</button>
+        <button class="filtro" data-filtro="cupcakes">Cupcakes</button>
+        <button class="filtro" data-filtro="galletas">Galletas</button>
+        <button class="filtro" data-filtro="postres">Postres</button>
+      </div>
+
+      <!-- ================= CUADRÍCULA ================= -->
+      <div class="galeria__grid" id="galeriaGrid">
+
+        <figure class="item" data-categoria="pasteles">
+          <button class="item__btn" aria-label="Ver foto: Pastel de frambuesa">
+            <img src="img/pasteles.jpg" alt="Pastel de frambuesa" loading="lazy">
+          </button>
+          <figcaption class="item__info">
+            <h3>Pastel de frambuesa</h3>
+            <p>Desde $280</p>
+          </figcaption>
+        </figure>
+
+        <figure class="item" data-categoria="cupcakes">
+          <button class="item__btn" aria-label="Ver foto: Cupcakes con fresa">
+            <img src="img/cupcakes.jpg" alt="Cupcakes con fresa" loading="lazy">
+          </button>
+          <figcaption class="item__info">
+            <h3>Cupcakes con fresa</h3>
+            <p>$35 por pieza</p>
+          </figcaption>
+        </figure>
+
+        <figure class="item" data-categoria="galletas">
+          <button class="item__btn" aria-label="Ver foto: Galletas con chispas">
+            <img src="img/galletas.jpg" alt="Galletas con chispas de chocolate" loading="lazy">
+          </button>
+          <figcaption class="item__info">
+            <h3>Galletas con chispas</h3>
+            <p>$120 la caja</p>
+          </figcaption>
+        </figure>
+
+        <figure class="item" data-categoria="pasteles">
+          <button class="item__btn" aria-label="Ver foto: Pastel de vainilla y fresas">
+            <img src="img/pastel-vainilla-fresas.jpg" alt="Pastel de vainilla y fresas" loading="lazy">
+          </button>
+          <figcaption class="item__info">
+            <h3>Pastel de vainilla y fresas</h3>
+            <p>$250</p>
+          </figcaption>
+        </figure>
+
+        <figure class="item" data-categoria="galletas">
+          <button class="item__btn" aria-label="Ver foto: Galletas decoradas">
+            <img src="img/galletas-decoradas.jpg" alt="Galletas decoradas navideñas" loading="lazy">
+          </button>
+          <figcaption class="item__info">
+            <h3>Galletas decoradas</h3>
+            <p>$150</p>
+          </figcaption>
+        </figure>
+
+        <figure class="item item--ilustracion" data-categoria="postres">
+          <button class="item__btn" aria-label="Ver foto: Rollo de fresa">
+            <img src="img/rollo-fresa.png" alt="Rollo de fresa" loading="lazy">
+          </button>
+          <figcaption class="item__info">
+            <h3>Rollo de fresa</h3>
+            <p>$60 la rebanada</p>
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <p class="galeria__vacio" id="galeriaVacio" hidden>Pronto tendremos más fotos en esta categoría 🍰</p>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta">
+      <div class="cta__contenedor">
+        <div class="cta__texto">
+          <h2>¿Algo te <em>encantó</em>?</h2>
+          <p>Cuéntanos qué te gustó y lo hacemos a tu medida para tu celebración.</p>
+        </div>
+        <a href="index.html#contacto" class="boton boton--blanco">Cotizar</a>
+      </div>
+      <img src="img/cupcake-ilustracion.png" alt="" class="cta__cupcake">
+    </section>
+  </main>
+
+  <!-- ================= VISOR DE FOTO (lightbox) ================= -->
+  <div class="visor" id="visor" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="visor__cerrar" id="visorCerrar" aria-label="Cerrar">&times;</button>
+    <button class="visor__nav visor__nav--prev" id="visorPrev" aria-label="Foto anterior">&#10094;</button>
+    <figure class="visor__figura">
+      <img src="" alt="" id="visorImg">
+      <figcaption id="visorTexto"></figcaption>
+    </figure>
+    <button class="visor__nav visor__nav--next" id="visorNext" aria-label="Foto siguiente">&#10095;</button>
+  </div>
+
+  <!-- ================= FOOTER (igual que el inicio) ================= -->
+  <footer class="footer" id="contacto">
+    <div class="footer__contenedor">
+      <div class="footer__marca">
+        <a href="index.html" class="logo">
+          <img src="img/logo.png" alt="" class="logo__icono">
+          <span class="logo__nombre">Dulce <em>Encanto</em></span>
+        </a>
+        <p>Repostería artesanal para tus celebraciones y tu día a día.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <a href="tel:5572141527">55 72 14 15 27</a></p>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <a href="mailto:dulceencanto@gmail.com">dulceencanto@gmail.com</a></p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Ubicación</h4>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-7-7-12a7 7 0 0 1 14 0c0 5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          Puebla, Puebla</p>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          10:00 a.m. – 6:00 p.m.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Redes sociales</h4>
+        <p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6"/></svg>
+          <a href="#">Dulce_encanto</a></p>
+        <p><svg class="relleno" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-3.5H14V7.5c0-1 .4-1.7 1.8-1.7H18V2.6A24 24 0 0 0 15.3 2.5C12.6 2.5 10.7 4.1 10.7 7v2.5H8V13h2.7v8z"/></svg>
+          <a href="#">Dulce Encanto</a></p>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Dulce Encanto · Repostería artesanal</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/galeria.js"></script>
+</body>
+</html>
