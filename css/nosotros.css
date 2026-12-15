@@ -1,0 +1,197 @@
+/* ==========================================
+   DULCE ENCANTO - PÁGINA NOSOTROS
+========================================== */
+
+
+/* PORTADA */
+
+.nosotros-portada {
+    background-color: #EBCDD5;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.nosotros-portada h1 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 65px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.nosotros-portada p {
+    font-size: 17px;
+    color: #333333;
+}
+
+
+/* PRESENTACIÓN */
+
+.nuestra-historia {
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.historia-imagen {
+    flex: 1;
+    min-width: 280px;
+    max-width: 450px;
+}
+
+.historia-imagen img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.historia-texto {
+    flex: 1;
+    min-width: 280px;
+    max-width: 500px;
+}
+
+.historia-texto h2 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.historia-texto p {
+    color: #333333;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+
+/* ESENCIA */
+
+.esencia {
+    background-color: #F6E7E9;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.esencia h2 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.esencia > p {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #333333;
+}
+
+
+/* VALORES */
+
+.valores {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #FAF8F4;
+}
+
+.valores h2 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 35px;
+}
+
+.valores-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.valor {
+    background-color: #FFFFFF;
+    border: 1px solid #EBCDD5;
+    border-radius: 20px;
+    padding: 30px 25px;
+    width: 250px;
+    transition: transform 0.3s ease;
+}
+
+.valor:hover {
+    transform: translateY(-5px);
+}
+
+.valor h3 {
+    color: #A43D60;
+    font-family: "Times New Roman", serif;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.valor p {
+    color: #333333;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* FRASE FINAL */
+
+.frase-final {
+    background-color: #A43D60;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 55px 8%;
+}
+
+.frase-final p {
+    font-family: "Times New Roman", serif;
+    font-size: 30px;
+    font-style: italic;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .nosotros-portada h1 {
+        font-size: 45px;
+    }
+
+    .historia-texto h2,
+    .esencia h2,
+    .valores h2 {
+        font-size: 34px;
+    }
+
+    .nuestra-historia {
+        padding: 45px 7%;
+        gap: 30px;
+    }
+
+    .historia-imagen img {
+        height: 280px;
+    }
+
+    .valor {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .frase-final p {
+        font-size: 24px;
+    }
+
+}
+
