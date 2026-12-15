@@ -1,0 +1,312 @@
+@charset "UTF-8";
+/* CSS Document */
+
+/* =====================================
+   GALERÍA - DULCE ENCANTO
+   ===================================== */
+
+/* PORTADA DE GALERÍA */
+
+.galeria-banner {
+    background: linear-gradient(135deg, #f9e3e5, #fff2e9);
+    text-align: center;
+    padding: 85px 20px;
+    color: #65443f;
+}
+
+.galeria-banner .subtitulo {
+    color: #b8757b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.galeria-banner h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #704b46;
+    font-family: Arial, san-serif;
+}
+
+.galeria-banner p:not(.subtitulo) {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+    color: #755c57;
+}
+
+
+/* =====================================
+   CONTENEDOR PRINCIPAL
+   ===================================== */
+
+.galeria-contenedor {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+
+/* TÍTULO DE GALERÍA */
+
+.galeria-titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.galeria-titulo h2 {
+    color: #704b46;
+    font-family: Times NewRoma, serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.galeria-titulo p {
+    color: #8a7470;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   BOTONES DE FILTROS
+   ===================================== */
+
+.galeria-filtros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.filtro-galeria {
+    border: 1px solid #e8c5c5;
+    background-color: #fff;
+    color: #805b56;
+    padding: 11px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filtro-galeria:hover,
+.filtro-galeria.activo {
+    background-color: #c9878d;
+    color: white;
+    border-color: #c9878d;
+    transform: translateY(-2px);
+}
+
+.filtro-galeria:focus-visible {
+    outline: 3px solid #704b46;
+    outline-offset: 3px;
+}
+
+
+/* =====================================
+   CUADRÍCULA DE FOTOGRAFÍAS
+   ===================================== */
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* TARJETAS DE FOTOGRAFÍAS */
+
+.foto-galeria {
+    position: relative;
+    height: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #f8e8e8;
+    box-shadow: 0 5px 18px rgba(90, 50, 45, 0.10);
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.foto-galeria:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(90, 50, 45, 0.18);
+}
+
+
+/* IMÁGENES */
+
+.foto-galeria img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.foto-galeria:hover img {
+    transform: scale(1.08);
+}
+
+
+/* DESCRIPCIÓN DE CADA FOTOGRAFÍA */
+
+.foto-descripcion {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 20px 20px;
+    color: white;
+    background: linear-gradient(
+        to top,
+        rgba(60, 35, 32, 0.85),
+        transparent
+    );
+    transition: padding 0.3s ease;
+}
+
+.foto-descripcion h3 {
+    font-size: 19px;
+    margin-bottom: 7px;
+    font-family: Times Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif"serif;
+}
+
+.foto-descripcion p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #fff4f0;
+}
+
+
+/* CLASE PARA FILTRAR FOTOGRAFÍAS */
+
+.foto-galeria.oculto {
+    display: none;
+}
+
+
+/* =====================================
+   INVITACIÓN A REALIZAR PEDIDOS
+   ===================================== */
+
+.galeria-pedido {
+    background-color: #f9e7e5;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.galeria-pedido h2 {
+    color: #704b46;
+    font-size: 30px;
+    font-family: Georgia, serif;
+    margin-bottom: 18px;
+}
+
+.galeria-pedido p {
+    color: #805f59;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.galeria-pedido a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #bd7e83;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.galeria-pedido a:hover {
+    background-color: #925d62;
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   DISEÑO RESPONSIVO
+   ===================================== */
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeria-banner h2 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    .galeria-banner {
+        padding: 60px 20px;
+    }
+
+    .galeria-banner h2 {
+        font-size: 27px;
+    }
+
+    .galeria-contenedor {
+        padding: 50px 18px;
+    }
+
+    .galeria-titulo h2 {
+        font-size: 27px;
+    }
+
+    .galeria-filtros {
+        gap: 9px;
+    }
+
+    .filtro-galeria {
+        padding: 9px 17px;
+        font-size: 13px;
+    }
+
+    .galeria-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .foto-galeria {
+        height: 270px;
+    }
+
+    .galeria-pedido {
+        padding: 50px 20px;
+    }
+
+    .galeria-pedido h2 {
+        font-size: 25px;
+    }
+
+}
+
+
+/* ACCESIBILIDAD: REDUCIR ANIMACIONES */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .foto-galeria,
+    .foto-galeria img,
+    .filtro-galeria,
+    .galeria-pedido a {
+        transition: none;
+    }
+
+}
