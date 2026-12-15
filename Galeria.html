@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galería | Dulce Encanto</title>
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/galeria.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+
+        <div class="logo">
+            <h1>Dulce Encanto</h1>
+            <p>Repostería artesanal</p>
+        </div>
+
+        <!-- MENU DE NAVEGACION -->
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- PORTADA DE GALERIA -->
+    <section class="galeria-banner">
+
+        <p class="subtitulo">NUESTRO TRABAJO</p>
+
+        <h2>Un poquito de Dulce Encanto</h2>
+
+        <p>
+            Cada creación tiene una historia, un detalle
+            especial y mucho amor en su preparación.
+            ¡Conoce algunos de nuestros trabajos!
+        </p>
+
+    </section>
+
+
+    <!-- CONTENIDO DE GALERIA -->
+    <main class="galeria-contenedor">
+
+        <div class="galeria-titulo">
+
+            <h2>Nuestra Galería</h2>
+
+            <p>
+                Descubre nuestras creaciones y encuentra
+                inspiración para tu próxima celebración.
+            </p>
+
+        </div>
+
+
+        <!-- FILTROS -->
+        <div class="galeria-filtros">
+
+            <button class="filtro-galeria activo"
+                data-categoria="todos">
+                Todos
+            </button>
+
+            <button class="filtro-galeria"
+                data-categoria="pasteles">
+                Pasteles
+            </button>
+
+            <button class="filtro-galeria"
+                data-categoria="cupcakes">
+                Cupcakes
+            </button>
+
+            <button class="filtro-galeria"
+                data-categoria="galletas">
+                Galletas
+            </button>
+
+            <button class="filtro-galeria"
+                data-categoria="postres">
+                Postres
+            </button>
+
+        </div>
+
+
+        <!-- FOTOGRAFIAS -->
+        <section class="galeria-grid">
+
+
+            <!-- PASTELES -->
+            <div class="foto-galeria" data-categoria="pasteles">
+
+                <img src="../img/pastel-fresas.jpg"
+                    alt="Pastel decorado con fresas">
+
+                <div class="foto-descripcion">
+                    <h3>Pasteles</h3>
+                    <p>Creaciones especiales para celebrar.</p>
+                </div>
+
+            </div>
+
+
+            <div class="foto-galeria" data-categoria="pasteles">
+
+                <img src="../img/pastel-chocolate.jpg"
+                    alt="Pastel de chocolate">
+
+                <div class="foto-descripcion">
+                    <h3>Pasteles personalizados</h3>
+                    <p>Diseños únicos para cada ocasión.</p>
+                </div>
+
+            </div>
+
+
+            <!-- CUPCAKES -->
+            <div class="foto-galeria" data-categoria="cupcakes">
+
+                <img src="../img/cupcake-vainilla.jpg"
+                    alt="Cupcakes decorados">
+
+                <div class="foto-descripcion">
+                    <h3>Cupcakes</h3>
+                    <p>Pequeños detalles llenos de sabor.</p>
+                </div>
+
+            </div>
+
+
+            <div class="foto-galeria" data-categoria="cupcakes">
+
+                <img src="../img/cupcake-chocolate.jpg"
+                    alt="Cupcakes de chocolate">
+
+                <div class="foto-descripcion">
+                    <h3>Cupcakes especiales</h3>
+                    <p>Decoraciones para cada celebración.</p>
+                </div>
+
+            </div>
+
+
+            <!-- GALLETAS -->
+            <div class="foto-galeria" data-categoria="galletas">
+
+                <img src="../img/galletas-decoradas.jpg"
+                    alt="Galletas decoradas">
+
+                <div class="foto-descripcion">
+                    <h3>Galletas</h3>
+                    <p>Detalles dulces y personalizados.</p>
+                </div>
+
+            </div>
+
+
+            <div class="foto-galeria" data-categoria="galletas">
+
+                <img src="../img/galletas-chocolate.jpg"
+                    alt="Galletas de chocolate">
+
+                <div class="foto-descripcion">
+                    <h3>Galletas artesanales</h3>
+                    <p>Elaboradas con mucho cariño.</p>
+                </div>
+
+            </div>
+
+
+            <!-- POSTRES -->
+            <div class="foto-galeria" data-categoria="postres">
+
+                <img src="../img/postre-fresa.jpg"
+                    alt="Postre de fresa">
+
+                <div class="foto-descripcion">
+                    <h3>Postres</h3>
+                    <p>Delicias para cualquier momento.</p>
+                </div>
+
+            </div>
+
+
+            <div class="foto-galeria" data-categoria="postres">
+
+                <img src="../img/postre-especial.jpg"
+                    alt="Postre especial">
+
+                <div class="foto-descripcion">
+                    <h3>Postres especiales</h3>
+                    <p>Un toque dulce para compartir.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- INVITACION A PEDIDOS -->
+    <section class="galeria-pedido">
+
+        <h2>¿Te gustaría una creación especial?</h2>
+
+        <p>
+            Cuéntanos tu idea y hagamos realidad
+            ese detalle dulce que estás imaginando.
+        </p>
+
+        <a href="pedidos.html">
+            Realizar pedido
+        </a>
+
+    </section>
+
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+
+        <div class="footer-contenido">
+
+            <h2>Dulce Encanto</h2>
+
+            <p>Repostería artesanal hecha con amor.</p>
+
+        </div>
+
+        <div class="footer-enlaces">
+
+            <h3>Explora</h3>
+
+            <a href="../index.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="galeria.html">Galería</a>
+            <a href="pedidos.html">Pedidos</a>
+            <a href="contacto.html">Contacto</a>
+
+        </div>
+
+    </footer>
+
+    <div class="copyright">
+        <p>© 2026 Dulce Encanto. Todos los derechos reservados.</p>
+    </div>
+
+
+</body>
+</html>
+
